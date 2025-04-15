@@ -23,7 +23,7 @@ Google gebruikt de code web vitals om prestaties van websites te meten. Deze met
 ## `Hoe voer je een performance audit uit?`
 Met een performance audit controleer je of een website snel genoeg is voor alle soorten gebruikers. Hiervoor gebruik je specifieke tools die inzicht geven in de snelheid en de prestaties:
 
-- `Lighthouse: `geeft een overzicht van de prestaties van een website
+- `Lighthouse:` geeft een overzicht van de prestaties van een website
 - `PageSpeed Insights:` toont hoe echte gebruikers de snelheid ervaren.
 - `WebPageTest:` helpt om problemen te identificeren en geeft praktische oplossingen.
 
