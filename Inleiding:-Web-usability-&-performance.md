@@ -14,9 +14,7 @@ Usability is belangrijk omdat het direct van invloed is op de ervaring van de ge
 
 Performance gaat specifiek over hoe snel een website laadt en reageert. Stel je voor: een gebruiker heeft een oudere telefoon of een trage verbinding. Voor hen is een snelle website essentieel. Wanneer pagina's traag laden, kan dit frustrerend zijn en ervoor zorgen dat gebruikers afhaken. Snelle laadtijden verbeteren dus niet alleen de ervaring, maar zorgen ook voor een betere toegankelijkheid voor iedereen.
 
-***
-
-## Core web vitals en hun rol in de user experience
+### Core web vitals en hun rol in de user experience
 
 Google gebruikt de code web vitals om prestaties van websites te meten. Deze metingen laten zien hoe snel een website laadt, hoe snel je ermee kunt werken en hoe stabiel de pagina is tijdens het gebruik.
 
