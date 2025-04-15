@@ -32,3 +32,12 @@ Het is belangrijk om te streven naar deze doelen om ervoor te zorgen dat je webs
 
 
 ***
+
+## Hoe voer je een performance audit uit?
+Met een performance audit controleer je of een website snel genoeg is voor alle soorten gebruikers. Hiervoor gebruik je specifieke tools die inzicht geven in de snelheid en de prestaties:
+
+- Lighthouse: geeft een overzicht van de prestaties van een website
+- PageSpeed Insights: toont hoe echte gebruikers de snelheid ervaren.
+- WebPageTest: helpt om problemen te identificeren en geeft praktische oplossingen.
+
+Door regelmatig een performance audit uit te voeren, zorg je ervoor dat alle gebruikers een snelle, toegankelijke en prettige ervaring hebben.
